@@ -9,7 +9,7 @@ This stage uses two public datasets.
 
 ### 1. Rider timing at the trot
 
-![Rider lag by riding position](preview.webp)
+![Rider lag by riding position](horse_rider_lag.png)
 
 In this dataset, the rider's pelvis followed the horse most closely in the sitting
 phase of rising trot (0.4% of stride time), compared with the rising phase (4.8%)
