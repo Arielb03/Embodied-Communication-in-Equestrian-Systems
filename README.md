@@ -3,6 +3,8 @@ This project explores the interaction between horse and rider as a coordinated s
 
 **Question:** How does carrying a rider change the rhythm and symmetry of a horse's movement?
 
+**Paper:** [Read the full paper (PDF)](Horse%20analyze%20essay.pdf)
+
 ## Preliminary analysis
 
 This stage uses two public datasets.
