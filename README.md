@@ -11,6 +11,15 @@ In this dataset, the rider's pelvis followed the horse most closely in the sitti
 phase of rising trot (0.4% of stride time), compared with the rising phase (4.8%)
 and the two-point seat (4.1%).
 
+### Hindquarter asymmetry
+
+![Hindquarter asymmetry with and without a rider](horse_asymmetry.png)
+
+On tarmac, mean hindquarter asymmetry was 5.4 mm without a rider and 12.1 to 17.5 mm
+with a rider. The response differed between horses: Horses 5 and 6 were less asymmetric
+in one rising trot condition (Rising LD) than without a rider.
+
+
 **Limitations:** six horses, one jockey, trot only.
 
 **Data:** Supporting file S2, https://doi.org/10.1371/journal.pone.0324753.
